@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:nymph_scratched_festive_rubber_rotated_270_from_nymph_festive_rubber_stonecutting"
+        "recipes": "extravaganza:nymph_scratched_festive_rubber_rotated_270_from_nymph_festive_rubber_stonecutting"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

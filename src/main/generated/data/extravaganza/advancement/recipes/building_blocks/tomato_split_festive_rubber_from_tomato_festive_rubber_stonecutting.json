@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:tomato_split_festive_rubber_from_tomato_festive_rubber_stonecutting"
+        "recipes": "extravaganza:tomato_split_festive_rubber_from_tomato_festive_rubber_stonecutting"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

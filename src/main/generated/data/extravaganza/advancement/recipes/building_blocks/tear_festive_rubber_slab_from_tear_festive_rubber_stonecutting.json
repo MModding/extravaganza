@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:tear_festive_rubber_slab_from_tear_festive_rubber_stonecutting"
+        "recipes": "extravaganza:tear_festive_rubber_slab_from_tear_festive_rubber_stonecutting"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

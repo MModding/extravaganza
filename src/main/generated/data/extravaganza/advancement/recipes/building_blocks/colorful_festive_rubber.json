@@ -53,7 +53,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:colorful_festive_rubber"
+        "recipes": "extravaganza:colorful_festive_rubber"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

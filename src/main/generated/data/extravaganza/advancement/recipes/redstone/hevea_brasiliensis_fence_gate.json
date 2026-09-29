@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:hevea_brasiliensis_fence_gate"
+        "recipes": "extravaganza:hevea_brasiliensis_fence_gate"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

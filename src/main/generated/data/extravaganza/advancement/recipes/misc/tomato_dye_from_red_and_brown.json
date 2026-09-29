@@ -23,7 +23,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:tomato_dye_from_red_and_brown"
+        "recipes": "extravaganza:tomato_dye_from_red_and_brown"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

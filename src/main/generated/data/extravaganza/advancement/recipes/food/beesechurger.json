@@ -33,7 +33,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:beesechurger"
+        "recipes": "extravaganza:beesechurger"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

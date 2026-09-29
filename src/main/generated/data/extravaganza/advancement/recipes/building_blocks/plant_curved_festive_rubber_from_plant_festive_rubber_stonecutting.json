@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:plant_curved_festive_rubber_from_plant_festive_rubber_stonecutting"
+        "recipes": "extravaganza:plant_curved_festive_rubber_from_plant_festive_rubber_stonecutting"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

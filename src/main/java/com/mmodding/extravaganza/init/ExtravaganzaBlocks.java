@@ -17,6 +17,7 @@ import net.fabricmc.fabric.api.object.builder.v1.block.type.WoodTypeBuilder;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.data.BlockFamily;
 import net.minecraft.resources.ResourceKey;
+import net.minecraft.util.random.WeightedList;
 import net.minecraft.world.level.block.*;
 import net.minecraft.world.level.block.grower.TreeGrower;
 import net.minecraft.world.level.block.state.BlockBehaviour;
@@ -26,7 +27,6 @@ import net.minecraft.world.level.block.state.properties.WoodType;
 import net.minecraft.world.level.material.MapColor;
 
 import java.util.Map;
-import java.util.Optional;
 import java.util.function.BiFunction;
 import java.util.function.Supplier;
 
@@ -35,12 +35,12 @@ public class ExtravaganzaBlocks {
 	public static final WoodSet HEVEA_BRASILIENSIS = WoodSetBuilder.create(Extravaganza.namespace(), "hevea_brasiliensis", WoodTypeBuilder.copyOf(WoodType.OAK), BlockSetTypeBuilder.copyOf(BlockSetType.OAK))
 		.withNormalLogFactory(HeveaBrasiliensisLog::new)
 		.withSettings(WoodSetSettings.create(true, WoodSetSettings.LogDisplay.WITH_HORIZONTAL, () -> Blocks.IRON_CHAIN, true, false))
-		.withTreeGrower(new TreeGrower("hevea_brasiliensis", Optional.empty(), Optional.of(ExtravaganzaWorldGeneration.HEVEA_BRASILIENSIS), Optional.empty()))
+		.withTreeGrower(new TreeGrower("hevea_brasiliensis", WeightedList.of(), WeightedList.of(ExtravaganzaFeatures.HEVEA_BRASILIENSIS), WeightedList.of(), null))
 		.buildAndRegister();
 
 	public static final Block BALL_PIT_REGISTRATION_TABLE = register("ball_pit_registration_table", BallPitRegistrationTableBlock::new, BlockBehaviour.Properties.of().noOcclusion().strength(2.0f).sound(SoundType.WOOD)).registerItem();
 	public static final Block BALL_PIT_CONTENT = register("ball_pit_content", BallPitContentBlock::new, BlockBehaviour.Properties.of().noCollision().sound(SoundType.SLIME_BLOCK)).registerItem();
-	public static final Block BALL_PIT_PROTECTION = register("ball_pit_protection", BallPitProtectionBlock::new, BlockBehaviour.Properties.of().noCollision().isValidSpawn(Blocks::never).isRedstoneConductor(Blocks::never).isSuffocating(Blocks::never).isViewBlocking(Blocks::always).replaceable());
+	public static final Block BALL_PIT_PROTECTION = register("ball_pit_protection", BallPitProtectionBlock::new, BlockBehaviour.Properties.of().noCollision().isValidSpawn(Blocks::never).isRedstoneConductor(Blocks::never).isSuffocating(Blocks::never).isViewBlocking((_, _, _, _) -> true).replaceable());
 
 	public static final Block BALL_DISTRIBUTOR = register("ball_distributor", BallDistributorBlock::new, BlockBehaviour.Properties.of().requiresCorrectToolForDrops().strength(2.5f, 3.0f).noOcclusion().sound(SoundType.LANTERN)).registerItem();
 

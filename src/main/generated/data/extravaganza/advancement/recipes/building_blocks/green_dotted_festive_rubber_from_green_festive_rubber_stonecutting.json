@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:green_dotted_festive_rubber_from_green_festive_rubber_stonecutting"
+        "recipes": "extravaganza:green_dotted_festive_rubber_from_green_festive_rubber_stonecutting"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

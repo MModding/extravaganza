@@ -23,7 +23,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:way_too_sugary_whitecake"
+        "recipes": "extravaganza:way_too_sugary_whitecake"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

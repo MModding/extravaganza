@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:cyan_sharped_festive_rubber_rotated_90_wall"
+        "recipes": "extravaganza:cyan_sharped_festive_rubber_rotated_90_wall"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

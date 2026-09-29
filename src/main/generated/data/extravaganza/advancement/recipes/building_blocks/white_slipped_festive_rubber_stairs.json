@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:white_slipped_festive_rubber_stairs"
+        "recipes": "extravaganza:white_slipped_festive_rubber_stairs"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

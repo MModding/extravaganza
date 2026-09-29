@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:light_blue_sharped_festive_rubber_rotated_270_slab"
+        "recipes": "extravaganza:light_blue_sharped_festive_rubber_rotated_270_slab"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

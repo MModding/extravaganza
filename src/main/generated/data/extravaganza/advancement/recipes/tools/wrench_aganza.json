@@ -33,7 +33,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:wrench_aganza"
+        "recipes": "extravaganza:wrench_aganza"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

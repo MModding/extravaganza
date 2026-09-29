@@ -33,7 +33,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:enderman_balloon"
+        "recipes": "extravaganza:enderman_balloon"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

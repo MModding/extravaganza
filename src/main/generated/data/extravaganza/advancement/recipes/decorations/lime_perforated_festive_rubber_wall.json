@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:lime_perforated_festive_rubber_wall"
+        "recipes": "extravaganza:lime_perforated_festive_rubber_wall"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

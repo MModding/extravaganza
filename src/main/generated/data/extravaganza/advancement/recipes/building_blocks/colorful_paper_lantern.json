@@ -43,7 +43,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:colorful_paper_lantern"
+        "recipes": "extravaganza:colorful_paper_lantern"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:light_gray_sharped_festive_rubber_rotated_270_wall_from_light_gray_sharped_festive_rubber_rotated_270_stonecutting"
+        "recipes": "extravaganza:light_gray_sharped_festive_rubber_rotated_270_wall_from_light_gray_sharped_festive_rubber_rotated_270_stonecutting"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

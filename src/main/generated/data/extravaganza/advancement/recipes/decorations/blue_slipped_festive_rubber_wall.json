@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:blue_slipped_festive_rubber_wall"
+        "recipes": "extravaganza:blue_slipped_festive_rubber_wall"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

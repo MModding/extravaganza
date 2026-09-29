@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:white_paper_lantern"
+        "recipes": "extravaganza:white_paper_lantern"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

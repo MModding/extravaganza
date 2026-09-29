@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:yellow_festive_rubber_glass_wall"
+        "recipes": "extravaganza:yellow_festive_rubber_glass_wall"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

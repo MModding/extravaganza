@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:green_sharped_festive_rubber_rotated_90_stairs"
+        "recipes": "extravaganza:green_sharped_festive_rubber_rotated_90_stairs"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

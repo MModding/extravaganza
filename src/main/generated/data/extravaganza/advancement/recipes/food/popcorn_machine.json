@@ -43,7 +43,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:popcorn_machine"
+        "recipes": "extravaganza:popcorn_machine"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

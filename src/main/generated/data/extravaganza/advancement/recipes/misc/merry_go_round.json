@@ -33,7 +33,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:merry_go_round"
+        "recipes": "extravaganza:merry_go_round"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

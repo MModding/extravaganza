@@ -23,7 +23,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:nymph_confetti"
+        "recipes": "extravaganza:nymph_confetti"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

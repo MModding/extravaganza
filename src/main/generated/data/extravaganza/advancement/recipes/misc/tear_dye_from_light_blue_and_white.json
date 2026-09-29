@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:tear_dye_from_light_blue_and_white"
+        "recipes": "extravaganza:tear_dye_from_light_blue_and_white"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

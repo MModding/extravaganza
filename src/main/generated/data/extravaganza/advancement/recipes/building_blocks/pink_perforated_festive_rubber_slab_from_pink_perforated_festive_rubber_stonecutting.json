@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:pink_perforated_festive_rubber_slab_from_pink_perforated_festive_rubber_stonecutting"
+        "recipes": "extravaganza:pink_perforated_festive_rubber_slab_from_pink_perforated_festive_rubber_stonecutting"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

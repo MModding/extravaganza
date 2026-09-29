@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:black_festive_rubber_grate_wall"
+        "recipes": "extravaganza:black_festive_rubber_grate_wall"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

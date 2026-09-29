@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:hevea_brasiliensis_sign"
+        "recipes": "extravaganza:hevea_brasiliensis_sign"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

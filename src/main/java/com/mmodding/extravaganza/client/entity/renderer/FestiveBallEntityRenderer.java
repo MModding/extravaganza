@@ -45,7 +45,7 @@ public class FestiveBallEntityRenderer extends EntityRenderer<FestiveBallEntity,
 			poseStack.pushPose();
 			poseStack.translate(0.0f, 0.15f, 0.0f);
 			poseStack.scale(0.8f, 0.8f, 0.8f);
-			submitNodeCollector.submitModel(this.model, state, poseStack, this.getTexture(state), state.lightCoords, OverlayTexture.NO_OVERLAY, state.outlineColor, null);
+			submitNodeCollector.submitModel(this.model, state, poseStack, this.getTexture(state), state.lightCoords, OverlayTexture.NO_OVERLAY, state.outlineColor);
 			poseStack.popPose();
 		}
 	}

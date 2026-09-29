@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:tear_perforated_festive_rubber_stairs_from_tear_perforated_festive_rubber_stonecutting"
+        "recipes": "extravaganza:tear_perforated_festive_rubber_stairs_from_tear_perforated_festive_rubber_stonecutting"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

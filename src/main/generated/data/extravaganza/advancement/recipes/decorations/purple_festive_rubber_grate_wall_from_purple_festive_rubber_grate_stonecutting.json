@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:purple_festive_rubber_grate_wall_from_purple_festive_rubber_grate_stonecutting"
+        "recipes": "extravaganza:purple_festive_rubber_grate_wall_from_purple_festive_rubber_grate_stonecutting"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

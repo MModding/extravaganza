@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:pink_festive_rubber_glass_stairs"
+        "recipes": "extravaganza:pink_festive_rubber_glass_stairs"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:tomato_scratched_festive_rubber_rotated_270_stairs_from_tomato_scratched_festive_rubber_rotated_270_stonecutting"
+        "recipes": "extravaganza:tomato_scratched_festive_rubber_rotated_270_stairs_from_tomato_scratched_festive_rubber_rotated_270_stonecutting"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

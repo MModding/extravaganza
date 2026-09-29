@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:tear_scratched_festive_rubber_rotated_180_from_tear_festive_rubber_stonecutting"
+        "recipes": "extravaganza:tear_scratched_festive_rubber_rotated_180_from_tear_festive_rubber_stonecutting"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:plant_festive_rubber_glass_slab_from_plant_festive_rubber_glass_stonecutting"
+        "recipes": "extravaganza:plant_festive_rubber_glass_slab_from_plant_festive_rubber_glass_stonecutting"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

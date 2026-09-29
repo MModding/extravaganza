@@ -33,7 +33,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:cherry_balloon"
+        "recipes": "extravaganza:cherry_balloon"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

@@ -23,7 +23,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:tear_trash_can"
+        "recipes": "extravaganza:tear_trash_can"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

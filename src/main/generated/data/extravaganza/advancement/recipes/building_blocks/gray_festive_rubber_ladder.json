@@ -23,7 +23,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:gray_festive_rubber_ladder"
+        "recipes": "extravaganza:gray_festive_rubber_ladder"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

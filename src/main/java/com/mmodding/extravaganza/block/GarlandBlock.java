@@ -4,7 +4,6 @@ import com.google.common.collect.ImmutableMap;
 import com.google.common.collect.Maps;
 import com.mmodding.extravaganza.init.ExtravaganzaBlocks;
 import com.mmodding.extravaganza.init.ExtravaganzaItems;
-import com.mojang.serialization.MapCodec;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.util.RandomSource;
@@ -31,8 +30,6 @@ import net.minecraft.world.phys.Vec3;
 import java.util.Map;
 
 public class GarlandBlock extends PipeBlock {
-
-	public static final MapCodec<GarlandBlock> CODEC = simpleCodec(GarlandBlock::new);
 
 	public static final BooleanProperty ATTACHED_NORTH = BooleanProperty.create("attached_north");
 	public static final BooleanProperty ATTACHED_EAST = BooleanProperty.create("attached_east");
@@ -61,11 +58,6 @@ public class GarlandBlock extends PipeBlock {
 				.setValue(ATTACHED_SOUTH, false).setValue(ATTACHED_WEST, false)
 				.setValue(ATTACHED_UP, false).setValue(ATTACHED_DOWN, false)
 		);
-	}
-
-	@Override
-	protected MapCodec<? extends PipeBlock> codec() {
-		return CODEC;
 	}
 
 	private Direction determineDirection(BlockHitResult hit) {

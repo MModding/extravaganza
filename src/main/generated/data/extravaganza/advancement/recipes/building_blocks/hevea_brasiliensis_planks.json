@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:hevea_brasiliensis_planks"
+        "recipes": "extravaganza:hevea_brasiliensis_planks"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

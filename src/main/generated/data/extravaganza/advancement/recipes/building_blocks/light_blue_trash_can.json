@@ -23,7 +23,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:light_blue_trash_can"
+        "recipes": "extravaganza:light_blue_trash_can"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

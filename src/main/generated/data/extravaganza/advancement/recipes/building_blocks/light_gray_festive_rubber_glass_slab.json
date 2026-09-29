@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:light_gray_festive_rubber_glass_slab"
+        "recipes": "extravaganza:light_gray_festive_rubber_glass_slab"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

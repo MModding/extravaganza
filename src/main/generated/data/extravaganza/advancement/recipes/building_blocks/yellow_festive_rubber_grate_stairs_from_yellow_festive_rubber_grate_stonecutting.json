@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:yellow_festive_rubber_grate_stairs_from_yellow_festive_rubber_grate_stonecutting"
+        "recipes": "extravaganza:yellow_festive_rubber_grate_stairs_from_yellow_festive_rubber_grate_stonecutting"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

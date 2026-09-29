@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:tear_curved_festive_rubber_wall"
+        "recipes": "extravaganza:tear_curved_festive_rubber_wall"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

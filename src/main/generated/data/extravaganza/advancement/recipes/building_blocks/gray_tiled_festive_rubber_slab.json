@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:gray_tiled_festive_rubber_slab"
+        "recipes": "extravaganza:gray_tiled_festive_rubber_slab"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

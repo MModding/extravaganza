@@ -53,7 +53,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:colorful_confetti"
+        "recipes": "extravaganza:colorful_confetti"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

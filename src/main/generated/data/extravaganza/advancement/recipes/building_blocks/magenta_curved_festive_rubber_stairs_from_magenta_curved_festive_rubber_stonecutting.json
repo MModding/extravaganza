@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:magenta_curved_festive_rubber_stairs_from_magenta_curved_festive_rubber_stonecutting"
+        "recipes": "extravaganza:magenta_curved_festive_rubber_stairs_from_magenta_curved_festive_rubber_stonecutting"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:tear_split_festive_rubber_stairs"
+        "recipes": "extravaganza:tear_split_festive_rubber_stairs"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

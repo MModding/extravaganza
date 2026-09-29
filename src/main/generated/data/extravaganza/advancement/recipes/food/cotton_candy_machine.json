@@ -33,7 +33,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:cotton_candy_machine"
+        "recipes": "extravaganza:cotton_candy_machine"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

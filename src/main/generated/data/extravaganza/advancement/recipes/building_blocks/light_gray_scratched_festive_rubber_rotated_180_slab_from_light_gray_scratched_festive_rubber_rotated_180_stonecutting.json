@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:light_gray_scratched_festive_rubber_rotated_180_slab_from_light_gray_scratched_festive_rubber_rotated_180_stonecutting"
+        "recipes": "extravaganza:light_gray_scratched_festive_rubber_rotated_180_slab_from_light_gray_scratched_festive_rubber_rotated_180_stonecutting"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:cyan_poured_festive_rubber_stairs"
+        "recipes": "extravaganza:cyan_poured_festive_rubber_stairs"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

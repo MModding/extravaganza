@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:stripped_hevea_brasiliensis_wood"
+        "recipes": "extravaganza:stripped_hevea_brasiliensis_wood"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

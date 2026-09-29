@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:yellow_trash_can"
+        "recipes": "extravaganza:yellow_trash_can"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

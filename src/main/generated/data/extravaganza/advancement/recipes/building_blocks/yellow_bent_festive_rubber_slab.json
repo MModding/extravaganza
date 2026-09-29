@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:yellow_bent_festive_rubber_slab"
+        "recipes": "extravaganza:yellow_bent_festive_rubber_slab"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

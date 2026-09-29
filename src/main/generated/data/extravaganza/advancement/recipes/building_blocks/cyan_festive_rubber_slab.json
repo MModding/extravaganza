@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:cyan_festive_rubber_slab"
+        "recipes": "extravaganza:cyan_festive_rubber_slab"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

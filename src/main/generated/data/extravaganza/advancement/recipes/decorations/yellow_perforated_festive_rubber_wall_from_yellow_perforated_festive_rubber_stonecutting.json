@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:yellow_perforated_festive_rubber_wall_from_yellow_perforated_festive_rubber_stonecutting"
+        "recipes": "extravaganza:yellow_perforated_festive_rubber_wall_from_yellow_perforated_festive_rubber_stonecutting"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

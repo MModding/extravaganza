@@ -23,7 +23,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:cyan_confetti"
+        "recipes": "extravaganza:cyan_confetti"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

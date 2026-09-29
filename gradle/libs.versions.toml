@@ -1,14 +1,14 @@
 [versions]
 java = "25"
-minecraft = "26.2"
-fabric_loader = "0.19.3"
+minecraft = "26.3"
+fabric_loader = "0.19.5"
 
-fabric_api = "0.154.0+26.2"
-mmodding = "0.6.5-alpha+26.2"
+fabric_api = "0.161.0+26.3"
+mmodding = "0.8.0-alpha+26.3"
 
 # Integrations
 
-ouch = "1.9.0+26.2"
+ouch = "1.10.0+26.3-rc-1"
 
 [libraries]
 minecraft = { module = "com.mojang:minecraft", version.ref = "minecraft" }

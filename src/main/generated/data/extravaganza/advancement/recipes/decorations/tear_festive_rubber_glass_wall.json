@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:tear_festive_rubber_glass_wall"
+        "recipes": "extravaganza:tear_festive_rubber_glass_wall"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

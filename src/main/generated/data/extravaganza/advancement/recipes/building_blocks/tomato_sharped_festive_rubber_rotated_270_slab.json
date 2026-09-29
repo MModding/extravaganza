@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:tomato_sharped_festive_rubber_rotated_270_slab"
+        "recipes": "extravaganza:tomato_sharped_festive_rubber_rotated_270_slab"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

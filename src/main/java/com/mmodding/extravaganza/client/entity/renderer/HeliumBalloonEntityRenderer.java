@@ -38,10 +38,10 @@ public class HeliumBalloonEntityRenderer extends EntityRenderer<HeliumBalloonEnt
 	@Override
 	public void submit(HeliumBalloonRenderState state, PoseStack poseStack, SubmitNodeCollector submitNodeCollector, CameraRenderState camera) {
 		poseStack.pushPose();
-		poseStack.mulPose(Axis.XP.rotationDegrees(180.0f));
+		poseStack.rotate(Axis.XP.rotationDegrees(180.0f));
 		poseStack.translate(0.0, -0.3, 0.0);
 		Identifier texture = Extravaganza.createId("textures/entity/helium_balloon/" + state.variant + ".png");
-		submitNodeCollector.submitModel(this.model, state, poseStack, texture, state.lightCoords, OverlayTexture.NO_OVERLAY, state.outlineColor, null);
+		submitNodeCollector.submitModel(this.model, state, poseStack, texture, state.lightCoords, OverlayTexture.NO_OVERLAY, state.outlineColor);
 		poseStack.popPose();
 	}
 }

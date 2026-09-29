@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:white_ink_puddle"
+        "recipes": "extravaganza:white_ink_puddle"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

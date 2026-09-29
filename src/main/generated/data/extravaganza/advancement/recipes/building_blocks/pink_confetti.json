@@ -23,7 +23,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:pink_confetti"
+        "recipes": "extravaganza:pink_confetti"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

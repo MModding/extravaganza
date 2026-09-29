@@ -2,10 +2,10 @@ package com.mmodding.extravaganza.block;
 
 import com.mmodding.extravaganza.block.entity.CottonCandyMachineBlockEntity;
 import com.mmodding.extravaganza.init.ExtravaganzaItems;
-import com.mojang.serialization.MapCodec;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.network.chat.Component;
+import net.minecraft.util.Prediction;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.entity.player.Player;
@@ -29,8 +29,6 @@ import org.jetbrains.annotations.Nullable;
 
 public class CottonCandyMachineBlock extends BaseEntityBlock {
 
-	public static final MapCodec<CottonCandyMachineBlock> CODEC = simpleCodec(CottonCandyMachineBlock::new);
-
 	public static final EnumProperty<Direction> FACING = BlockStateProperties.HORIZONTAL_FACING;
 
 	public static final VoxelShape SHAPE = Block.box(2.0, 0.0, 2.0, 14.0, 12.0, 14.0);
@@ -38,11 +36,6 @@ public class CottonCandyMachineBlock extends BaseEntityBlock {
 	public CottonCandyMachineBlock(Properties properties) {
 		super(properties);
 		this.registerDefaultState(this.defaultBlockState().setValue(CottonCandyMachineBlock.FACING, Direction.NORTH));
-	}
-
-	@Override
-	protected MapCodec<? extends BaseEntityBlock> codec() {
-		return CottonCandyMachineBlock.CODEC;
 	}
 
 	@Override
@@ -94,7 +87,7 @@ public class CottonCandyMachineBlock extends BaseEntityBlock {
 						else {
 							player.setItemInHand(hand, newStack);
 							if (!player.addItem(cottonCandyStack)) {
-								player.drop(cottonCandyStack, false);
+								player.drop(cottonCandyStack, false, Prediction.SERVER_ONLY);
 							}
 						}
 						ccmbe.decreaseSugarAmount(count * 4);

@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:orange_festive_rubber_glass_wall_from_orange_festive_rubber_glass_stonecutting"
+        "recipes": "extravaganza:orange_festive_rubber_glass_wall_from_orange_festive_rubber_glass_stonecutting"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

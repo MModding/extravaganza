@@ -8,7 +8,8 @@ import com.mmodding.extravaganza.data.ExtravaganzaBlockModelProcessors;
 import com.mmodding.extravaganza.init.*;
 import com.mmodding.extravaganza.item.RubberScraperItem;
 import com.mmodding.extravaganza.resource.ExtravaganzaDamageTypeResources;
-import com.mmodding.extravaganza.resource.ExtravaganzaWorldGenerationResources;
+import com.mmodding.extravaganza.resource.ExtravaganzaFeatureResources;
+import com.mmodding.extravaganza.resource.ExtravaganzaPlacementResources;
 import com.mmodding.library.block.api.wrapper.BlockRelatives;
 import com.mmodding.library.core.api.AdvancedContainer;
 import com.mmodding.library.datagen.api.ExtendedDataGeneratorEntrypoint;
@@ -73,8 +74,8 @@ public class ExtravaganzaDataGenerator implements ExtendedDataGeneratorEntrypoin
 	public void setupManager(DataManager manager) {
 		// Resources
 		manager.resource(Registries.DAMAGE_TYPE, ExtravaganzaDamageTypeResources::configure);
-		manager.resource(Registries.CONFIGURED_FEATURE, ExtravaganzaWorldGenerationResources::configureFeatures);
-		manager.resource(Registries.PLACED_FEATURE, ExtravaganzaWorldGenerationResources::configurePlacements);
+		manager.resource(Registries.FEATURE, ExtravaganzaFeatureResources::configure);
+		manager.resource(Registries.PLACED_FEATURE, ExtravaganzaPlacementResources::configure);
 
 		// Assets
 		manager.chain(ExtravaganzaBlocks.class, DefaultDataHandlers.BLOCK_MODELS)

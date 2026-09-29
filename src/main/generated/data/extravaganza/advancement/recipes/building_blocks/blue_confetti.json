@@ -23,7 +23,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:blue_confetti"
+        "recipes": "extravaganza:blue_confetti"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

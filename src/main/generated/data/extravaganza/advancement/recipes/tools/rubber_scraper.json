@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:rubber_scraper"
+        "recipes": "extravaganza:rubber_scraper"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

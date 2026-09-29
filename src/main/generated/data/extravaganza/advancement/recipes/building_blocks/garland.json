@@ -53,7 +53,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:garland"
+        "recipes": "extravaganza:garland"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

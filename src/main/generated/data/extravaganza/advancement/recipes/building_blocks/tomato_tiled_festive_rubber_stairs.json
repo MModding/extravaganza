@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:tomato_tiled_festive_rubber_stairs"
+        "recipes": "extravaganza:tomato_tiled_festive_rubber_stairs"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

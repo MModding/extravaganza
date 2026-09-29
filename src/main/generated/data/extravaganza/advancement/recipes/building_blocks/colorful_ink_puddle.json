@@ -53,7 +53,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:colorful_ink_puddle"
+        "recipes": "extravaganza:colorful_ink_puddle"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

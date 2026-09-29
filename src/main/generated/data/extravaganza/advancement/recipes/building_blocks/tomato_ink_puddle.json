@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:tomato_ink_puddle"
+        "recipes": "extravaganza:tomato_ink_puddle"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

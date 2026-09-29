@@ -33,7 +33,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:creeper_balloon"
+        "recipes": "extravaganza:creeper_balloon"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

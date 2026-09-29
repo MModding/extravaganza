@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:pink_barred_festive_rubber_wall"
+        "recipes": "extravaganza:pink_barred_festive_rubber_wall"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

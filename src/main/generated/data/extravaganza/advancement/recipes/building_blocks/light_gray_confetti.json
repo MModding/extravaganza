@@ -23,7 +23,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:light_gray_confetti"
+        "recipes": "extravaganza:light_gray_confetti"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

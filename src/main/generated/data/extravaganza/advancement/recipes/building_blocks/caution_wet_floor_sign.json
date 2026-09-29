@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:caution_wet_floor_sign"
+        "recipes": "extravaganza:caution_wet_floor_sign"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

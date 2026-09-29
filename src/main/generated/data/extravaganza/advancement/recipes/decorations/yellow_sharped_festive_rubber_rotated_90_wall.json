@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:yellow_sharped_festive_rubber_rotated_90_wall"
+        "recipes": "extravaganza:yellow_sharped_festive_rubber_rotated_90_wall"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

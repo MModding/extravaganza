@@ -41,7 +41,7 @@ public class Extravaganza implements ExtendedModInitializer {
 		manager.content(ExtravaganzaGameRules::register);
 		manager.content(ExtravaganzaParticleTypes::register);
 		manager.content(ExtravaganzaDataAttachments::register);
-		manager.content(ExtravaganzaWorldGeneration::register);
+		manager.content(ExtravaganzaFeatures::register);
 	}
 
 	@Override

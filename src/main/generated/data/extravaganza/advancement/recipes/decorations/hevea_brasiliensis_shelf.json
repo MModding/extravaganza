@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:hevea_brasiliensis_shelf"
+        "recipes": "extravaganza:hevea_brasiliensis_shelf"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

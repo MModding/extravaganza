@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:nymph_wooded_festive_rubber_wall_from_nymph_wooded_festive_rubber_stonecutting"
+        "recipes": "extravaganza:nymph_wooded_festive_rubber_wall_from_nymph_wooded_festive_rubber_stonecutting"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

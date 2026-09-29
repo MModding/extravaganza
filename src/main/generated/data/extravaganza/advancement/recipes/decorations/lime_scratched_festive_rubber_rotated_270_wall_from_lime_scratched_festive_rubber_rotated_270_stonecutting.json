@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:lime_scratched_festive_rubber_rotated_270_wall_from_lime_scratched_festive_rubber_rotated_270_stonecutting"
+        "recipes": "extravaganza:lime_scratched_festive_rubber_rotated_270_wall_from_lime_scratched_festive_rubber_rotated_270_stonecutting"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

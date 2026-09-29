@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:nymph_screwed_festive_rubber_stairs"
+        "recipes": "extravaganza:nymph_screwed_festive_rubber_stairs"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

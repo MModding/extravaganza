@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:yellow_confetti"
+        "recipes": "extravaganza:yellow_confetti"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:plant_barred_festive_rubber_stairs"
+        "recipes": "extravaganza:plant_barred_festive_rubber_stairs"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

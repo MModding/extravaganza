@@ -23,7 +23,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:magenta_confetti"
+        "recipes": "extravaganza:magenta_confetti"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

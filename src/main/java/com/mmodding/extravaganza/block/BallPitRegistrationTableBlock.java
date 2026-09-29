@@ -5,7 +5,6 @@ import com.mmodding.extravaganza.init.ExtravaganzaBlockEntities;
 import com.mmodding.extravaganza.init.ExtravaganzaBlocks;
 import com.mmodding.extravaganza.init.ExtravaganzaDataAttachments;
 import com.mmodding.extravaganza.init.ExtravaganzaItems;
-import com.mojang.serialization.MapCodec;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.network.chat.Component;
@@ -37,8 +36,6 @@ import org.jetbrains.annotations.Nullable;
 // This block will manage the full Ball Pool, including changing the power of the velocity in example.
 public class BallPitRegistrationTableBlock extends BaseEntityBlock {
 
-	public static final MapCodec<BallPitRegistrationTableBlock> CODEC = simpleCodec(BallPitRegistrationTableBlock::new);
-
 	public static final EnumProperty<Direction> FACING = BlockStateProperties.HORIZONTAL_FACING;
 
 	public static final BooleanProperty LOCK_SCAN = BooleanProperty.create("lock_scan");
@@ -52,11 +49,6 @@ public class BallPitRegistrationTableBlock extends BaseEntityBlock {
 				.setValue(BallPitRegistrationTableBlock.LOCK_SCAN, false)
 				.setValue(BallPitRegistrationTableBlock.LOCK_SETTINGS, false)
 		);
-	}
-
-	@Override
-	protected MapCodec<? extends BaseEntityBlock> codec() {
-		return BallPitRegistrationTableBlock.CODEC;
 	}
 
 	@Override

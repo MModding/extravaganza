@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:plant_scratched_festive_rubber_rotated_180_stairs"
+        "recipes": "extravaganza:plant_scratched_festive_rubber_rotated_180_stairs"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

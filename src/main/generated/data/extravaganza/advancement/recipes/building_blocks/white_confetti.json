@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:white_confetti"
+        "recipes": "extravaganza:white_confetti"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

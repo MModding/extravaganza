@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:magenta_perforated_festive_rubber_stairs"
+        "recipes": "extravaganza:magenta_perforated_festive_rubber_stairs"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

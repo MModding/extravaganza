@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:ball_pit_content"
+        "recipes": "extravaganza:ball_pit_content"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

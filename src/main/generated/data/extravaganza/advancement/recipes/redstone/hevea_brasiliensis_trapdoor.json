@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:hevea_brasiliensis_trapdoor"
+        "recipes": "extravaganza:hevea_brasiliensis_trapdoor"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

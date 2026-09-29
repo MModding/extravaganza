@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:white_screwed_festive_rubber_slab_from_white_screwed_festive_rubber_stonecutting"
+        "recipes": "extravaganza:white_screwed_festive_rubber_slab_from_white_screwed_festive_rubber_stonecutting"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

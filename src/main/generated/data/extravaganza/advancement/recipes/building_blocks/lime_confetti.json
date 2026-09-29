@@ -23,7 +23,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:lime_confetti"
+        "recipes": "extravaganza:lime_confetti"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

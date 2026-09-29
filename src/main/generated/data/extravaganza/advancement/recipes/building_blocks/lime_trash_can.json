@@ -23,7 +23,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:lime_trash_can"
+        "recipes": "extravaganza:lime_trash_can"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

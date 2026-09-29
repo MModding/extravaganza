@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:hevea_brasiliensis_stairs_from_hevea_brasiliensis_planks_stonecutting"
+        "recipes": "extravaganza:hevea_brasiliensis_stairs_from_hevea_brasiliensis_planks_stonecutting"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

@@ -25,8 +25,6 @@ public class MerryGoRoundEntity extends VehicleEntity {
 
 	private static final EntityDataAccessor<Byte> POWER = SynchedEntityData.defineId(MerryGoRoundEntity.class, EntityDataSerializers.BYTE);
 
-	private final InterpolationHandler interpolation = new InterpolationHandler(this, 3);
-
 	public MerryGoRoundEntity(EntityType<?> entityType, Level level) {
 		super(entityType, level);
 	}
@@ -67,9 +65,8 @@ public class MerryGoRoundEntity extends VehicleEntity {
 	}
 
 	@Override
-	@Nullable
-	public InterpolationHandler getInterpolation() {
-		return this.interpolation;
+	protected InterpolationHandler createInterpolationHandler() {
+		return LinearInterpolationHandler.create(this, 3);
 	}
 
 	@Override

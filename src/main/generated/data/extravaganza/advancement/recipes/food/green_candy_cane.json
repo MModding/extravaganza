@@ -23,7 +23,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:green_candy_cane"
+        "recipes": "extravaganza:green_candy_cane"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

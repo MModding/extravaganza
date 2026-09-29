@@ -23,7 +23,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:black_festive_rubber"
+        "recipes": "extravaganza:black_festive_rubber"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

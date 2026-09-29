@@ -43,7 +43,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:ball_distributor"
+        "recipes": "extravaganza:ball_distributor"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

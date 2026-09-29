@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:red_aligned_festive_rubber_stairs"
+        "recipes": "extravaganza:red_aligned_festive_rubber_stairs"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

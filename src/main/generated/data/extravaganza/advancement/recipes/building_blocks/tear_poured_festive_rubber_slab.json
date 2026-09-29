@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:tear_poured_festive_rubber_slab"
+        "recipes": "extravaganza:tear_poured_festive_rubber_slab"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

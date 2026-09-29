@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:cyan_curved_festive_rubber_from_cyan_festive_rubber_stonecutting"
+        "recipes": "extravaganza:cyan_curved_festive_rubber_from_cyan_festive_rubber_stonecutting"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

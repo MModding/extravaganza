@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:tomato_confetti"
+        "recipes": "extravaganza:tomato_confetti"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

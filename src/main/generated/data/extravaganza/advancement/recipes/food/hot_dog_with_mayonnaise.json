@@ -23,7 +23,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:hot_dog_with_mayonnaise"
+        "recipes": "extravaganza:hot_dog_with_mayonnaise"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

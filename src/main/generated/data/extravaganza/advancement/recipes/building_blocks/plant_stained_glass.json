@@ -23,7 +23,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:plant_stained_glass"
+        "recipes": "extravaganza:plant_stained_glass"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

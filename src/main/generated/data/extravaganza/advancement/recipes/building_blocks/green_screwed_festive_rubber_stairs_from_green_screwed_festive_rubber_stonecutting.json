@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:green_screwed_festive_rubber_stairs_from_green_screwed_festive_rubber_stonecutting"
+        "recipes": "extravaganza:green_screwed_festive_rubber_stairs_from_green_screwed_festive_rubber_stonecutting"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

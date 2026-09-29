@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:tomato_windowed_festive_rubber_wall_from_tomato_windowed_festive_rubber_stonecutting"
+        "recipes": "extravaganza:tomato_windowed_festive_rubber_wall_from_tomato_windowed_festive_rubber_stonecutting"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

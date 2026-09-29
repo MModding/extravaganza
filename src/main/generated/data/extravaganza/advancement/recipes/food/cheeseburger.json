@@ -33,7 +33,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:cheeseburger"
+        "recipes": "extravaganza:cheeseburger"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:lime_aligned_festive_rubber_slab_from_lime_aligned_festive_rubber_stonecutting"
+        "recipes": "extravaganza:lime_aligned_festive_rubber_slab_from_lime_aligned_festive_rubber_stonecutting"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

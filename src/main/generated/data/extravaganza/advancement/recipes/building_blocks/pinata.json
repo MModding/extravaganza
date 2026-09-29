@@ -43,7 +43,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:pinata"
+        "recipes": "extravaganza:pinata"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

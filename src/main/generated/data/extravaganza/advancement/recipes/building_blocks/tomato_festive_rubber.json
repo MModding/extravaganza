@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:tomato_festive_rubber"
+        "recipes": "extravaganza:tomato_festive_rubber"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

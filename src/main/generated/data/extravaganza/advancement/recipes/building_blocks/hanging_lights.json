@@ -43,7 +43,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:hanging_lights"
+        "recipes": "extravaganza:hanging_lights"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

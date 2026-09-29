@@ -40,10 +40,10 @@ public class MerryGoRoundEntityRenderer extends EntityRenderer<MerryGoRoundEntit
 	@Override
 	public void submit(MerryGoRoundRenderState state, PoseStack poseStack, SubmitNodeCollector submitNodeCollector, CameraRenderState camera) {
 		poseStack.pushPose();
-		poseStack.mulPose(Axis.XP.rotationDegrees(180.0f));
+		poseStack.rotate(Axis.XP.rotationDegrees(180.0f));
 		poseStack.translate(0.0, -2 * state.boundingBoxHeight, 0.0);
-		poseStack.mulPose(Axis.YP.rotationDegrees(state.yRot));
-		submitNodeCollector.submitModel(this.model, state, poseStack, TEXTURE, state.lightCoords, OverlayTexture.NO_OVERLAY, state.outlineColor, null);
+		poseStack.rotate(Axis.YP.rotationDegrees(state.yRot));
+		submitNodeCollector.submitModel(this.model, state, poseStack, TEXTURE, state.lightCoords, OverlayTexture.NO_OVERLAY, state.outlineColor);
 		poseStack.popPose();
 	}
 }

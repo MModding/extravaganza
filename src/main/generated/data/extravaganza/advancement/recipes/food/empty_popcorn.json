@@ -23,7 +23,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "extravaganza:empty_popcorn"
+        "recipes": "extravaganza:empty_popcorn"
       },
       "trigger": "minecraft:recipe_unlocked"
     },
