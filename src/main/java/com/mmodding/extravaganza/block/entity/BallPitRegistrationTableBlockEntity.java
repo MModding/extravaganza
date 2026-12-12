@@ -4,7 +4,7 @@ import com.mmodding.extravaganza.block.BallPitContentBlock;
 import com.mmodding.extravaganza.init.ExtravaganzaBlockEntities;
 import com.mmodding.extravaganza.init.ExtravaganzaBlocks;
 import net.minecraft.core.BlockPos;
-import net.minecraft.core.HolderLookup;
+import net.minecraft.core.HolderGetter;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.network.protocol.Packet;
 import net.minecraft.network.protocol.game.ClientGamePacketListener;
@@ -73,7 +73,7 @@ public class BallPitRegistrationTableBlockEntity extends BlockEntity {
 	}
 
 	@Override
-	public CompoundTag getUpdateTag(HolderLookup.Provider registries) {
+	public CompoundTag getUpdateTag(HolderGetter.Provider registries) {
 		return this.saveCustomOnly(registries);
 	}
 

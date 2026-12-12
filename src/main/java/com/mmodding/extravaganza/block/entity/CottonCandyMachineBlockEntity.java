@@ -2,9 +2,8 @@ package com.mmodding.extravaganza.block.entity;
 
 import com.mmodding.extravaganza.init.ExtravaganzaBlockEntities;
 import net.minecraft.core.BlockPos;
-import net.minecraft.core.HolderLookup;
+import net.minecraft.core.HolderGetter;
 import net.minecraft.nbt.CompoundTag;
-import net.minecraft.util.Mth;
 import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.storage.ValueInput;
@@ -29,7 +28,7 @@ public class CottonCandyMachineBlockEntity extends BlockEntity {
 	}
 
 	@Override
-	public CompoundTag getUpdateTag(HolderLookup.Provider registries) {
+	public CompoundTag getUpdateTag(HolderGetter.Provider registries) {
 		return this.saveCustomOnly(registries);
 	}
 
@@ -42,7 +41,7 @@ public class CottonCandyMachineBlockEntity extends BlockEntity {
 	}
 
 	public void increaseSugarAmount(int sugarAmount) {
-		this.sugarAmount = Mth.clamp(this.sugarAmount + sugarAmount, 0, 256);
+		this.sugarAmount = Math.clamp(this.sugarAmount + sugarAmount, 0, 256);
 	}
 
 	public boolean canDecreaseSugarAmount() {
@@ -50,7 +49,7 @@ public class CottonCandyMachineBlockEntity extends BlockEntity {
 	}
 
 	public void decreaseSugarAmount(int sugarAmount) {
-		this.sugarAmount = Mth.clamp(this.sugarAmount - sugarAmount, 0, 256);
+		this.sugarAmount = Math.clamp(this.sugarAmount - sugarAmount, 0, 256);
 	}
 
 	public int clampCottonCandyCount(int cottonCandyCount) {

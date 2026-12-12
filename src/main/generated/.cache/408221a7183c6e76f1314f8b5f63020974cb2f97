@@ -1,4 +1,4 @@
-// 26.3	-999999999-01-01T00:00:00	Extravaganza!/Automated Block Loot Tables
+// 26.4	-999999999-01-01T00:00:00	Extravaganza!/Automated Block Loot Tables
 d15a5a5e7c677676acfdd64d9fc06017cc6c0da1 data/extravaganza/loot_table/blocks/ball_distributor.json
 bd79dbeb4ef191f0a05ab228ffeb57e574a1ef03 data/extravaganza/loot_table/blocks/ball_pit_content.json
 8fcc4f05cee57f4a41fa31e23d37569d86e43137 data/extravaganza/loot_table/blocks/ball_pit_registration_table.json

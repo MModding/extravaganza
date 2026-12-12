@@ -1,15 +1,20 @@
 package com.mmodding.extravaganza.dispenser;
 
 import com.mmodding.extravaganza.item.HeliumBalloonItem;
+import com.mojang.serialization.MapCodec;
+import com.mojang.serialization.codecs.RecordCodecBuilder;
 import net.minecraft.core.dispenser.BlockSource;
-import net.minecraft.core.dispenser.DispenseItemBehavior;
+import net.minecraft.core.dispenser.DispenseBehavior;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.block.DispenserBlock;
 
-public class HeliumBalloonDispenseBehavior implements DispenseItemBehavior {
+public record HeliumBalloonDispenseBehavior() implements DispenseBehavior {
+
+	public static final HeliumBalloonDispenseBehavior INSTANCE = new HeliumBalloonDispenseBehavior();
+	public static final MapCodec<HeliumBalloonDispenseBehavior> MAP_CODEC = MapCodec.unit(INSTANCE);
 
 	@Override
-	public ItemStack dispense(BlockSource source, ItemStack dispensed) {
+	public DispenseResult execute(BlockSource source, ItemStack dispensed) {
 		HeliumBalloonItem balloonItem = (HeliumBalloonItem) dispensed.getItem();
 		source.level().addFreshEntity(
 			balloonItem.createEntity(
@@ -20,6 +25,11 @@ public class HeliumBalloonDispenseBehavior implements DispenseItemBehavior {
 			)
 		);
 		dispensed.consume(1, null);
-		return dispensed;
+		return DispenseResult.success(dispensed);
+	}
+
+	@Override
+	public MapCodec<? extends DispenseBehavior> codec() {
+		return MAP_CODEC;
 	}
 }

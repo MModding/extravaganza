@@ -9,7 +9,6 @@ import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.network.chat.Component;
 import net.minecraft.server.level.ServerPlayer;
-import net.minecraft.util.Mth;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.entity.player.Player;
@@ -103,7 +102,7 @@ public class BallPitRegistrationTableBlock extends BaseEntityBlock {
 			}
 			else if (!level.getBlockState(pos).getValue(BallPitRegistrationTableBlock.LOCK_SETTINGS)) {
 				if (bpitbe.getPoolSettings().power < 15) {
-					bpitbe.getPoolSettings().power = Mth.clamp(bpitbe.getPoolSettings().power + 1, 1, 15);
+					bpitbe.getPoolSettings().power = Math.clamp(bpitbe.getPoolSettings().power + 1, 1, 15);
 				}
 				else {
 					bpitbe.getPoolSettings().power = 1;

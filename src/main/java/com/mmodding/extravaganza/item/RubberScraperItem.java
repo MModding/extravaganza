@@ -2,7 +2,8 @@ package com.mmodding.extravaganza.item;
 
 import com.mmodding.extravaganza.init.ExtravaganzaBlockTags;
 import net.minecraft.core.BlockPos;
-import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.core.HolderGetter;
+import net.minecraft.core.registries.Registries;
 import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.item.Item;
@@ -19,8 +20,8 @@ public class RubberScraperItem extends Item {
 		super(properties);
 	}
 
-	public static Tool createToolComponent() {
-		return new Tool(List.of(Tool.Rule.minesAndDrops(BuiltInRegistries.acquireBootstrapRegistrationLookup(BuiltInRegistries.BLOCK).getOrThrow(ExtravaganzaBlockTags.RUBBER_SCRAPPER_MINEABLE), 10.0f)), 1.0f, 1, false);
+	public static Tool createToolProperties(HolderGetter.Provider context) {
+		return new Tool(List.of(Tool.Rule.minesAndDrops(context.lookupOrThrow(Registries.BLOCK).getOrThrow(ExtravaganzaBlockTags.RUBBER_SCRAPPER_MINEABLE), 10.0f)), 1.0f, 1, false);
 	}
 
 	@Override

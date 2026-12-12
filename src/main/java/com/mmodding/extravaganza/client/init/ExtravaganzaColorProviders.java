@@ -5,8 +5,9 @@ import com.mmodding.extravaganza.client.color.item.ExtravaganzaColorSource;
 import com.mmodding.library.core.api.AdvancedContainer;
 import com.mmodding.library.java.api.color.Color;
 import net.fabricmc.fabric.api.client.rendering.v1.BlockColorRegistry;
-import net.minecraft.client.color.item.ItemTintSources;
+import net.minecraft.client.core.registries.BuiltInClientRegistries;
 import net.minecraft.core.Holder;
+import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.world.level.block.Block;
 
@@ -54,6 +55,6 @@ public class ExtravaganzaColorProviders {
 	public static void register(AdvancedContainer mod) {
 		ExtravaganzaColorProviders.applyColorSet(mod, "ink_puddle");
 		ExtravaganzaColorProviders.applyColorSet(mod, "confetti");
-		ItemTintSources.ID_MAPPER.put(Extravaganza.createId("color"), ExtravaganzaColorSource.CODEC);
+		mod.register(BuiltInClientRegistries.ITEM_TINT_SOURCE_TYPE, "color", ExtravaganzaColorSource.CODEC);
 	}
 }

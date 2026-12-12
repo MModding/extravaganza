@@ -5,7 +5,6 @@ import com.mmodding.extravaganza.block.entity.BallPitRegistrationTableBlockEntit
 import com.mmodding.extravaganza.init.ExtravaganzaBlocks;
 import net.minecraft.core.BlockPos;
 import net.minecraft.network.chat.Component;
-import net.minecraft.util.Mth;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.player.Player;
@@ -41,7 +40,7 @@ public class WrenchAganzaItem extends Item {
 			}
 			else if (!level.getBlockState(pos).getValue(BallPitRegistrationTableBlock.LOCK_SETTINGS)) {
 				if (bpitbe.getPoolSettings().power < 15) {
-					bpitbe.getPoolSettings().power = Mth.clamp(bpitbe.getPoolSettings().power + 1, 1, 15);
+					bpitbe.getPoolSettings().power = Math.clamp(bpitbe.getPoolSettings().power + 1, 1, 15);
 				}
 				else {
 					bpitbe.getPoolSettings().power = 1;

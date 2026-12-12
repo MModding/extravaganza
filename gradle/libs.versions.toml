@@ -1,14 +1,14 @@
 [versions]
 java = "25"
-minecraft = "26.3"
-fabric_loader = "0.19.5"
+minecraft = "26.4"
+fabric_loader = "0.20.1"
 
-fabric_api = "0.161.0+26.3"
-mmodding = "0.8.0-alpha+26.3"
+fabric_api = "0.169.3+26.4"
+mmodding = "0.10.1-alpha+26.4"
 
 # Integrations
 
-ouch = "1.10.0+26.3-rc-1"
+ouch = "1.11.0+26.4-rc-2"
 
 [libraries]
 minecraft = { module = "com.mojang:minecraft", version.ref = "minecraft" }
@@ -22,6 +22,6 @@ mmodding = { module = "com.mmodding:mmodding-library", version.ref = "mmodding" 
 ouch = { module = "maven.modrinth:ouch", version.ref = "ouch" }
 
 [plugins]
-fabric_loom = { id = "net.fabricmc.fabric-loom", version = "1.17+" }
+fabric_loom = { id = "net.fabricmc.fabric-loom", version = "1.19-SNAPSHOT" }
 mod_publish = { id = "me.modmuss50.mod-publish-plugin", version = "2.0.0" }
 mmodding_gradle = { id = "com.mmodding.gradle", version = "0.1.8-beta" }

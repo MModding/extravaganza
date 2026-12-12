@@ -1,4 +1,5 @@
-// 26.3	-999999999-01-01T00:00:00	Extravaganza!/World Registries Exporter
+// 26.4	-999999999-01-01T00:00:00	Extravaganza!/World Registries Exporter
 af252b8e234c0211c3ebf74eb225bd64e0187fcf data/extravaganza/damage_type/trash.json
+ae335b03719e0483bcda205c6d146f5066ba01cd data/extravaganza/dispense_behavior/helium_balloon.json
 5b737e4b5f2600350c869d15751364d2ed13562a data/extravaganza/worldgen/feature/hevea_brasiliensis.json
 ec851d3d7d927aad40d231e5e984588beab0a35c data/extravaganza/worldgen/placed_feature/hevea_brasiliensis_checked.json

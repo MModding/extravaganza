@@ -20,6 +20,7 @@ import net.minecraft.resources.ResourceKey;
 import net.minecraft.util.random.WeightedList;
 import net.minecraft.world.level.block.*;
 import net.minecraft.world.level.block.grower.TreeGrower;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.properties.BlockSetType;
@@ -32,72 +33,72 @@ import java.util.function.Supplier;
 
 public class ExtravaganzaBlocks {
 
-	public static final WoodSet HEVEA_BRASILIENSIS = WoodSetBuilder.create(Extravaganza.namespace(), "hevea_brasiliensis", WoodTypeBuilder.copyOf(WoodType.OAK), BlockSetTypeBuilder.copyOf(BlockSetType.OAK))
+	public static final WoodSet HEVEA_BRASILIENSIS = WoodSetBuilder.create(Extravaganza.namespace(), "hevea_brasiliensis", WoodTypeBuilder.copyOf(WoodType.OAK), BlockSetTypeBuilder.copyOf(BlockSetType.DEFAULT_WOOD))
 		.withNormalLogFactory(HeveaBrasiliensisLog::new)
 		.withSettings(WoodSetSettings.create(true, WoodSetSettings.LogDisplay.WITH_HORIZONTAL, () -> Blocks.IRON_CHAIN, true, false))
-		.withTreeGrower(new TreeGrower("hevea_brasiliensis", WeightedList.of(), WeightedList.of(ExtravaganzaFeatures.HEVEA_BRASILIENSIS), WeightedList.of(), null))
+		.withTreeGrower(new TreeGrower(WeightedList.of(), WeightedList.of(ExtravaganzaFeatures.HEVEA_BRASILIENSIS), WeightedList.of(), null))
 		.buildAndRegister();
 
-	public static final Block BALL_PIT_REGISTRATION_TABLE = register("ball_pit_registration_table", BallPitRegistrationTableBlock::new, BlockBehaviour.Properties.of().noOcclusion().strength(2.0f).sound(SoundType.WOOD)).registerItem();
-	public static final Block BALL_PIT_CONTENT = register("ball_pit_content", BallPitContentBlock::new, BlockBehaviour.Properties.of().noCollision().sound(SoundType.SLIME_BLOCK)).registerItem();
+	public static final Block BALL_PIT_REGISTRATION_TABLE = register("ball_pit_registration_table", BallPitRegistrationTableBlock::new, BlockBehaviour.Properties.of().noOcclusion().strength(2.0f).sound(BlockSoundSets.WOOD)).registerItem();
+	public static final Block BALL_PIT_CONTENT = register("ball_pit_content", BallPitContentBlock::new, BlockBehaviour.Properties.of().noCollision().sound(BlockSoundSets.SLIME_BLOCK)).registerItem();
 	public static final Block BALL_PIT_PROTECTION = register("ball_pit_protection", BallPitProtectionBlock::new, BlockBehaviour.Properties.of().noCollision().isValidSpawn(Blocks::never).isRedstoneConductor(Blocks::never).isSuffocating(Blocks::never).isViewBlocking((_, _, _, _) -> true).replaceable());
 
-	public static final Block BALL_DISTRIBUTOR = register("ball_distributor", BallDistributorBlock::new, BlockBehaviour.Properties.of().requiresCorrectToolForDrops().strength(2.5f, 3.0f).noOcclusion().sound(SoundType.LANTERN)).registerItem();
+	public static final Block BALL_DISTRIBUTOR = register("ball_distributor", BallDistributorBlock::new, BlockBehaviour.Properties.of().requiresCorrectToolForDrops().strength(2.5f, 3.0f).noOcclusion().sound(BlockSoundSets.LANTERN)).registerItem();
 
-	public static final Block POPCORN_MACHINE = register("popcorn_machine", SimpleHorizontalFacingBlock::new, BlockBehaviour.Properties.of().requiresCorrectToolForDrops().strength(2.5f, 3.0f).noOcclusion().sound(SoundType.LANTERN)).registerItem();
+	public static final Block POPCORN_MACHINE = register("popcorn_machine", SimpleHorizontalFacingBlock::new, BlockBehaviour.Properties.of().requiresCorrectToolForDrops().strength(2.5f, 3.0f).noOcclusion().sound(BlockSoundSets.LANTERN)).registerItem();
 
-	public static final Block COTTON_CANDY_MACHINE = register("cotton_candy_machine", CottonCandyMachineBlock::new, BlockBehaviour.Properties.of().requiresCorrectToolForDrops().strength(2.5f, 3.0f).noOcclusion().sound(SoundType.LANTERN)).registerItem();
+	public static final Block COTTON_CANDY_MACHINE = register("cotton_candy_machine", CottonCandyMachineBlock::new, BlockBehaviour.Properties.of().requiresCorrectToolForDrops().strength(2.5f, 3.0f).noOcclusion().sound(BlockSoundSets.LANTERN)).registerItem();
 
-	public static final Block GARLAND = register("garland", GarlandBlock::new, BlockBehaviour.Properties.of().strength(0.5f, 2.0f).noOcclusion().sound(SoundType.WOOD)).registerItem();
+	public static final Block GARLAND = register("garland", GarlandBlock::new, BlockBehaviour.Properties.of().strength(0.5f, 2.0f).noOcclusion().sound(BlockSoundSets.WOOD)).registerItem();
 
-	public static final Block PINATA = register("pinata", PinataBlock::new, BlockBehaviour.Properties.of().strength(0.5f, 2.0f).noOcclusion().sound(SoundType.WOOL)).registerItem();
+	public static final Block PINATA = register("pinata", PinataBlock::new, BlockBehaviour.Properties.of().strength(0.5f, 2.0f).noOcclusion().sound(BlockSoundSets.WOOL)).registerItem();
 
-	public static final Block CAUTION_WET_FLOOR_SIGN = register("caution_wet_floor_sign", CautionWetFloorSignBlock::new, BlockBehaviour.Properties.of().strength(1.0f, 2.0f).mapColor(MapColor.COLOR_YELLOW).noOcclusion().sound(SoundType.WOOD)).registerItem();
+	public static final Block CAUTION_WET_FLOOR_SIGN = register("caution_wet_floor_sign", CautionWetFloorSignBlock::new, BlockBehaviour.Properties.of().strength(1.0f, 2.0f).mapColor(MapColor.COLOR_YELLOW).noOcclusion().sound(BlockSoundSets.WOOD)).registerItem();
 
 	// Not meant to be climbable.
-	public static final Block HANGING_LIGHTS = register("hanging_lights", LadderBlock::new, BlockBehaviour.Properties.of().instabreak().lightLevel(ignored -> 9).noOcclusion().sound(SoundType.WOOD)).registerItem();
+	public static final Block HANGING_LIGHTS = register("hanging_lights", LadderBlock::new, BlockBehaviour.Properties.of().instabreak().lightLevel(ignored -> 9).noOcclusion().sound(BlockSoundSets.WOOD)).registerItem();
 
-	public static final Block TEAR_STAINED_GLASS = register("tear_stained_glass", TransparentBlock::new, BlockBehaviour.Properties.of().strength(1.5f, 3.0f).noOcclusion().sound(SoundType.GLASS)).registerItem();
-	public static final Block PLANT_STAINED_GLASS = register("plant_stained_glass", TransparentBlock::new, BlockBehaviour.Properties.of().strength(1.5f, 3.0f).noOcclusion().sound(SoundType.GLASS)).registerItem();
-	public static final Block TOMATO_STAINED_GLASS = register("tomato_stained_glass", TransparentBlock::new, BlockBehaviour.Properties.of().strength(1.5f, 3.0f).noOcclusion().sound(SoundType.GLASS)).registerItem();
-	public static final Block NYMPH_STAINED_GLASS = register("nymph_stained_glass", TransparentBlock::new, BlockBehaviour.Properties.of().strength(1.5f, 3.0f).noOcclusion().sound(SoundType.GLASS)).registerItem();
+	public static final Block TEAR_STAINED_GLASS = register("tear_stained_glass", TransparentBlock::new, BlockBehaviour.Properties.of().strength(1.5f, 3.0f).noOcclusion().sound(BlockSoundSets.GLASS)).registerItem();
+	public static final Block PLANT_STAINED_GLASS = register("plant_stained_glass", TransparentBlock::new, BlockBehaviour.Properties.of().strength(1.5f, 3.0f).noOcclusion().sound(BlockSoundSets.GLASS)).registerItem();
+	public static final Block TOMATO_STAINED_GLASS = register("tomato_stained_glass", TransparentBlock::new, BlockBehaviour.Properties.of().strength(1.5f, 3.0f).noOcclusion().sound(BlockSoundSets.GLASS)).registerItem();
+	public static final Block NYMPH_STAINED_GLASS = register("nymph_stained_glass", TransparentBlock::new, BlockBehaviour.Properties.of().strength(1.5f, 3.0f).noOcclusion().sound(BlockSoundSets.GLASS)).registerItem();
 
-	public static final ExtravaganzaColoredVariants FESTIVE_RUBBER = ExtravaganzaBlocks.registerColoredBlockSet("festive_rubber", BlockBehaviour.Properties.of().sound(SoundType.PACKED_MUD));
-	public static final ExtravaganzaColoredVariants ALIGNED_FESTIVE_RUBBER = ExtravaganzaBlocks.registerColoredBlockSet("aligned_festive_rubber", BlockBehaviour.Properties.of().sound(SoundType.PACKED_MUD));
-	public static final ExtravaganzaColoredVariants BARRED_FESTIVE_RUBBER = ExtravaganzaBlocks.registerColoredBlockSet("barred_festive_rubber", BlockBehaviour.Properties.of().sound(SoundType.PACKED_MUD));
-	public static final ExtravaganzaColoredVariants BENT_FESTIVE_RUBBER = ExtravaganzaBlocks.registerColoredBlockSet("bent_festive_rubber", BlockBehaviour.Properties.of().sound(SoundType.PACKED_MUD));
-	public static final ExtravaganzaColoredVariants CURVED_FESTIVE_RUBBER = ExtravaganzaBlocks.registerColoredBlockSet("curved_festive_rubber", BlockBehaviour.Properties.of().sound(SoundType.PACKED_MUD));
-	public static final ExtravaganzaColoredVariants DOTTED_FESTIVE_RUBBER = ExtravaganzaBlocks.registerColoredBlockSet("dotted_festive_rubber", BlockBehaviour.Properties.of().sound(SoundType.PACKED_MUD));
-	public static final ExtravaganzaColoredVariants FESTIVE_RUBBER_GLASS = ExtravaganzaBlocks.registerColoredBlockSet("festive_rubber_glass", BlockBehaviour.Properties.of().noOcclusion().sound(SoundType.PACKED_MUD), TransparentBlock::new);
-	public static final ExtravaganzaColoredVariants FESTIVE_RUBBER_GRATE = ExtravaganzaBlocks.registerColoredBlockSet("festive_rubber_grate", BlockBehaviour.Properties.of().noOcclusion().sound(SoundType.PACKED_MUD), TransparentBlock::new);
-	public static final ExtravaganzaColoredVariants PADDED_FESTIVE_RUBBER = ExtravaganzaBlocks.registerColoredBlockSet("padded_festive_rubber", BlockBehaviour.Properties.of().sound(SoundType.PACKED_MUD));
-	public static final ExtravaganzaColoredVariants PERFORATED_FESTIVE_RUBBER = ExtravaganzaBlocks.registerColoredBlockSet("perforated_festive_rubber", BlockBehaviour.Properties.of().sound(SoundType.PACKED_MUD));
-	public static final ExtravaganzaColoredVariants PLANKED_FESTIVE_RUBBER = ExtravaganzaBlocks.registerColoredBlockSet("planked_festive_rubber", BlockBehaviour.Properties.of().sound(SoundType.WOOD));
-	public static final ExtravaganzaColoredVariants POURED_FESTIVE_RUBBER = ExtravaganzaBlocks.registerColoredBlockSet("poured_festive_rubber", BlockBehaviour.Properties.of().sound(SoundType.PACKED_MUD));
-	public static final ExtravaganzaColoredVariants SCRATCHED_FESTIVE_RUBBER = ExtravaganzaBlocks.registerColoredBlockSet("scratched_festive_rubber", BlockBehaviour.Properties.of().sound(SoundType.PACKED_MUD));
-	public static final ExtravaganzaColoredVariants SCRATCHED_FESTIVE_RUBBER_ROTATED_90 = ExtravaganzaBlocks.registerColoredBlockSet("scratched_festive_rubber_rotated_90", BlockBehaviour.Properties.of().sound(SoundType.PACKED_MUD));
-	public static final ExtravaganzaColoredVariants SCRATCHED_FESTIVE_RUBBER_ROTATED_180 = ExtravaganzaBlocks.registerColoredBlockSet("scratched_festive_rubber_rotated_180", BlockBehaviour.Properties.of().sound(SoundType.PACKED_MUD));
-	public static final ExtravaganzaColoredVariants SCRATCHED_FESTIVE_RUBBER_ROTATED_270 = ExtravaganzaBlocks.registerColoredBlockSet("scratched_festive_rubber_rotated_270", BlockBehaviour.Properties.of().sound(SoundType.PACKED_MUD));
-	public static final ExtravaganzaColoredVariants SCREWED_FESTIVE_RUBBER = ExtravaganzaBlocks.registerColoredBlockSet("screwed_festive_rubber", BlockBehaviour.Properties.of().sound(SoundType.PACKED_MUD));
-	public static final ExtravaganzaColoredVariants SHARPED_FESTIVE_RUBBER = ExtravaganzaBlocks.registerColoredBlockSet("sharped_festive_rubber", BlockBehaviour.Properties.of().sound(SoundType.PACKED_MUD));
-	public static final ExtravaganzaColoredVariants SHARPED_FESTIVE_RUBBER_ROTATED_90 = ExtravaganzaBlocks.registerColoredBlockSet("sharped_festive_rubber_rotated_90", BlockBehaviour.Properties.of().sound(SoundType.PACKED_MUD));
-	public static final ExtravaganzaColoredVariants SHARPED_FESTIVE_RUBBER_ROTATED_180 = ExtravaganzaBlocks.registerColoredBlockSet("sharped_festive_rubber_rotated_180", BlockBehaviour.Properties.of().sound(SoundType.PACKED_MUD));
-	public static final ExtravaganzaColoredVariants SHARPED_FESTIVE_RUBBER_ROTATED_270 = ExtravaganzaBlocks.registerColoredBlockSet("sharped_festive_rubber_rotated_270", BlockBehaviour.Properties.of().sound(SoundType.PACKED_MUD));
-	public static final ExtravaganzaColoredVariants SLIPPED_FESTIVE_RUBBER = ExtravaganzaBlocks.registerColoredBlockSet("slipped_festive_rubber", BlockBehaviour.Properties.of().sound(SoundType.PACKED_MUD));
-	public static final ExtravaganzaColoredVariants SPLIT_FESTIVE_RUBBER = ExtravaganzaBlocks.registerColoredBlockSet("split_festive_rubber", BlockBehaviour.Properties.of().sound(SoundType.PACKED_MUD));
-	public static final ExtravaganzaColoredVariants STRIPED_FESTIVE_RUBBER = ExtravaganzaBlocks.registerColoredBlockSet("striped_festive_rubber", BlockBehaviour.Properties.of().sound(SoundType.PACKED_MUD));
-	public static final ExtravaganzaColoredVariants TILED_FESTIVE_RUBBER = ExtravaganzaBlocks.registerColoredBlockSet("tiled_festive_rubber", BlockBehaviour.Properties.of().sound(SoundType.PACKED_MUD));
-	public static final ExtravaganzaColoredVariants TRAVERSABLE_FESTIVE_RUBBER = ExtravaganzaBlocks.registerColoredBlockSet("traversable_festive_rubber", BlockBehaviour.Properties.of().isSuffocating(Blocks::never).noOcclusion().sound(SoundType.PACKED_MUD), TraversableRubberBlock::new, TraversableRubberStairsBlock::new, TraversableRubberSlabBlock::new, TraversableRubberWallBlock::new);
-	public static final ExtravaganzaColoredVariants WINDOWED_FESTIVE_RUBBER = ExtravaganzaBlocks.registerColoredBlockSet("windowed_festive_rubber", BlockBehaviour.Properties.of().noOcclusion().sound(SoundType.PACKED_MUD), TransparentBlock::new);
-	public static final ExtravaganzaColoredVariants WOODED_FESTIVE_RUBBER = ExtravaganzaBlocks.registerColoredBlockSet("wooded_festive_rubber", BlockBehaviour.Properties.of().sound(SoundType.WOOD));
+	public static final ExtravaganzaColoredVariants FESTIVE_RUBBER = ExtravaganzaBlocks.registerColoredBlockSet("festive_rubber", BlockBehaviour.Properties.of().sound(BlockSoundSets.PACKED_MUD));
+	public static final ExtravaganzaColoredVariants ALIGNED_FESTIVE_RUBBER = ExtravaganzaBlocks.registerColoredBlockSet("aligned_festive_rubber", BlockBehaviour.Properties.of().sound(BlockSoundSets.PACKED_MUD));
+	public static final ExtravaganzaColoredVariants BARRED_FESTIVE_RUBBER = ExtravaganzaBlocks.registerColoredBlockSet("barred_festive_rubber", BlockBehaviour.Properties.of().sound(BlockSoundSets.PACKED_MUD));
+	public static final ExtravaganzaColoredVariants BENT_FESTIVE_RUBBER = ExtravaganzaBlocks.registerColoredBlockSet("bent_festive_rubber", BlockBehaviour.Properties.of().sound(BlockSoundSets.PACKED_MUD));
+	public static final ExtravaganzaColoredVariants CURVED_FESTIVE_RUBBER = ExtravaganzaBlocks.registerColoredBlockSet("curved_festive_rubber", BlockBehaviour.Properties.of().sound(BlockSoundSets.PACKED_MUD));
+	public static final ExtravaganzaColoredVariants DOTTED_FESTIVE_RUBBER = ExtravaganzaBlocks.registerColoredBlockSet("dotted_festive_rubber", BlockBehaviour.Properties.of().sound(BlockSoundSets.PACKED_MUD));
+	public static final ExtravaganzaColoredVariants FESTIVE_RUBBER_GLASS = ExtravaganzaBlocks.registerColoredBlockSet("festive_rubber_glass", BlockBehaviour.Properties.of().noOcclusion().sound(BlockSoundSets.PACKED_MUD), TransparentBlock::new);
+	public static final ExtravaganzaColoredVariants FESTIVE_RUBBER_GRATE = ExtravaganzaBlocks.registerColoredBlockSet("festive_rubber_grate", BlockBehaviour.Properties.of().noOcclusion().sound(BlockSoundSets.PACKED_MUD), TransparentBlock::new);
+	public static final ExtravaganzaColoredVariants PADDED_FESTIVE_RUBBER = ExtravaganzaBlocks.registerColoredBlockSet("padded_festive_rubber", BlockBehaviour.Properties.of().sound(BlockSoundSets.PACKED_MUD));
+	public static final ExtravaganzaColoredVariants PERFORATED_FESTIVE_RUBBER = ExtravaganzaBlocks.registerColoredBlockSet("perforated_festive_rubber", BlockBehaviour.Properties.of().sound(BlockSoundSets.PACKED_MUD));
+	public static final ExtravaganzaColoredVariants PLANKED_FESTIVE_RUBBER = ExtravaganzaBlocks.registerColoredBlockSet("planked_festive_rubber", BlockBehaviour.Properties.of().sound(BlockSoundSets.WOOD));
+	public static final ExtravaganzaColoredVariants POURED_FESTIVE_RUBBER = ExtravaganzaBlocks.registerColoredBlockSet("poured_festive_rubber", BlockBehaviour.Properties.of().sound(BlockSoundSets.PACKED_MUD));
+	public static final ExtravaganzaColoredVariants SCRATCHED_FESTIVE_RUBBER = ExtravaganzaBlocks.registerColoredBlockSet("scratched_festive_rubber", BlockBehaviour.Properties.of().sound(BlockSoundSets.PACKED_MUD));
+	public static final ExtravaganzaColoredVariants SCRATCHED_FESTIVE_RUBBER_ROTATED_90 = ExtravaganzaBlocks.registerColoredBlockSet("scratched_festive_rubber_rotated_90", BlockBehaviour.Properties.of().sound(BlockSoundSets.PACKED_MUD));
+	public static final ExtravaganzaColoredVariants SCRATCHED_FESTIVE_RUBBER_ROTATED_180 = ExtravaganzaBlocks.registerColoredBlockSet("scratched_festive_rubber_rotated_180", BlockBehaviour.Properties.of().sound(BlockSoundSets.PACKED_MUD));
+	public static final ExtravaganzaColoredVariants SCRATCHED_FESTIVE_RUBBER_ROTATED_270 = ExtravaganzaBlocks.registerColoredBlockSet("scratched_festive_rubber_rotated_270", BlockBehaviour.Properties.of().sound(BlockSoundSets.PACKED_MUD));
+	public static final ExtravaganzaColoredVariants SCREWED_FESTIVE_RUBBER = ExtravaganzaBlocks.registerColoredBlockSet("screwed_festive_rubber", BlockBehaviour.Properties.of().sound(BlockSoundSets.PACKED_MUD));
+	public static final ExtravaganzaColoredVariants SHARPED_FESTIVE_RUBBER = ExtravaganzaBlocks.registerColoredBlockSet("sharped_festive_rubber", BlockBehaviour.Properties.of().sound(BlockSoundSets.PACKED_MUD));
+	public static final ExtravaganzaColoredVariants SHARPED_FESTIVE_RUBBER_ROTATED_90 = ExtravaganzaBlocks.registerColoredBlockSet("sharped_festive_rubber_rotated_90", BlockBehaviour.Properties.of().sound(BlockSoundSets.PACKED_MUD));
+	public static final ExtravaganzaColoredVariants SHARPED_FESTIVE_RUBBER_ROTATED_180 = ExtravaganzaBlocks.registerColoredBlockSet("sharped_festive_rubber_rotated_180", BlockBehaviour.Properties.of().sound(BlockSoundSets.PACKED_MUD));
+	public static final ExtravaganzaColoredVariants SHARPED_FESTIVE_RUBBER_ROTATED_270 = ExtravaganzaBlocks.registerColoredBlockSet("sharped_festive_rubber_rotated_270", BlockBehaviour.Properties.of().sound(BlockSoundSets.PACKED_MUD));
+	public static final ExtravaganzaColoredVariants SLIPPED_FESTIVE_RUBBER = ExtravaganzaBlocks.registerColoredBlockSet("slipped_festive_rubber", BlockBehaviour.Properties.of().sound(BlockSoundSets.PACKED_MUD));
+	public static final ExtravaganzaColoredVariants SPLIT_FESTIVE_RUBBER = ExtravaganzaBlocks.registerColoredBlockSet("split_festive_rubber", BlockBehaviour.Properties.of().sound(BlockSoundSets.PACKED_MUD));
+	public static final ExtravaganzaColoredVariants STRIPED_FESTIVE_RUBBER = ExtravaganzaBlocks.registerColoredBlockSet("striped_festive_rubber", BlockBehaviour.Properties.of().sound(BlockSoundSets.PACKED_MUD));
+	public static final ExtravaganzaColoredVariants TILED_FESTIVE_RUBBER = ExtravaganzaBlocks.registerColoredBlockSet("tiled_festive_rubber", BlockBehaviour.Properties.of().sound(BlockSoundSets.PACKED_MUD));
+	public static final ExtravaganzaColoredVariants TRAVERSABLE_FESTIVE_RUBBER = ExtravaganzaBlocks.registerColoredBlockSet("traversable_festive_rubber", BlockBehaviour.Properties.of().isSuffocating(Blocks::never).noOcclusion().sound(BlockSoundSets.PACKED_MUD), TraversableRubberBlock::new, TraversableRubberStairsBlock::new, TraversableRubberSlabBlock::new, TraversableRubberWallBlock::new);
+	public static final ExtravaganzaColoredVariants WINDOWED_FESTIVE_RUBBER = ExtravaganzaBlocks.registerColoredBlockSet("windowed_festive_rubber", BlockBehaviour.Properties.of().noOcclusion().sound(BlockSoundSets.PACKED_MUD), TransparentBlock::new);
+	public static final ExtravaganzaColoredVariants WOODED_FESTIVE_RUBBER = ExtravaganzaBlocks.registerColoredBlockSet("wooded_festive_rubber", BlockBehaviour.Properties.of().sound(BlockSoundSets.WOOD));
 
-	public static final BlockHeap INK_PUDDLE = BlockHeap.register(FlattenedBlock::new, sColor -> sColor + "_ink_puddle", sColor -> BlockBehaviour.Properties.of().instabreak().friction(0.98f).noOcclusion().isRedstoneConductor(Blocks::never).sound(SoundType.PACKED_MUD).mapColor(ExtravaganzaColor.fromString(sColor).getMapColor()), Extravaganza.namespace(), ExtravaganzaColor.STRINGS).registerBlockItems();
-	public static final BlockHeap CONFETTI = BlockHeap.register(FlattenedBlock::new, sColor -> sColor + "_confetti", sColor -> BlockBehaviour.Properties.of().instabreak().noOcclusion().isRedstoneConductor(Blocks::never).sound(SoundType.PACKED_MUD).mapColor(ExtravaganzaColor.fromString(sColor).getMapColor()), Extravaganza.namespace(), ExtravaganzaColor.STRINGS).registerBlockItems();
-	public static final BlockHeap PAPER_LANTERN = BlockHeap.register(PaperLanternBlock::new, sColor -> sColor + "_paper_lantern", sColor -> BlockBehaviour.Properties.of().strength(1.5f, 3.0f).lightLevel(ignored -> 13).noOcclusion().sound(SoundType.PACKED_MUD).mapColor(ExtravaganzaColor.fromString(sColor).getMapColor()), Extravaganza.namespace(), ExtravaganzaColor.STRINGS).registerBlockItems();
-	public static final BlockHeap TRASH_CAN = BlockHeap.register(TrashCanBlock::new, sColor -> sColor + "_trash_can", sColor -> BlockBehaviour.Properties.of().requiresCorrectToolForDrops().strength(2.5f, 3.0f).noOcclusion().sound(SoundType.LANTERN).mapColor(ExtravaganzaColor.fromString(sColor).getMapColor()), Extravaganza.namespace(), ExtravaganzaColor.STRINGS).registerBlockItems();
-	public static final BlockHeap FESTIVE_RUBBER_LADDER = BlockHeap.register(RubberLadderBlock::new, sColor -> sColor + "_festive_rubber_ladder", sColor -> BlockBehaviour.Properties.of().strength(1.5f, 3.0f).noOcclusion().sound(SoundType.PACKED_MUD).mapColor(ExtravaganzaColor.fromString(sColor).getMapColor()), Extravaganza.namespace(), ExtravaganzaColor.STRINGS).registerBlockItems();
+	public static final BlockHeap INK_PUDDLE = BlockHeap.register(FlattenedBlock::new, sColor -> sColor + "_ink_puddle", sColor -> BlockBehaviour.Properties.of().instabreak().friction(0.98f).noOcclusion().isRedstoneConductor(Blocks::never).sound(BlockSoundSets.PACKED_MUD).mapColor(ExtravaganzaColor.fromString(sColor).getMapColor()), Extravaganza.namespace(), ExtravaganzaColor.STRINGS).registerBlockItems();
+	public static final BlockHeap CONFETTI = BlockHeap.register(FlattenedBlock::new, sColor -> sColor + "_confetti", sColor -> BlockBehaviour.Properties.of().instabreak().noOcclusion().isRedstoneConductor(Blocks::never).sound(BlockSoundSets.PACKED_MUD).mapColor(ExtravaganzaColor.fromString(sColor).getMapColor()), Extravaganza.namespace(), ExtravaganzaColor.STRINGS).registerBlockItems();
+	public static final BlockHeap PAPER_LANTERN = BlockHeap.register(PaperLanternBlock::new, sColor -> sColor + "_paper_lantern", sColor -> BlockBehaviour.Properties.of().strength(1.5f, 3.0f).lightLevel(ignored -> 13).noOcclusion().sound(BlockSoundSets.PACKED_MUD).mapColor(ExtravaganzaColor.fromString(sColor).getMapColor()), Extravaganza.namespace(), ExtravaganzaColor.STRINGS).registerBlockItems();
+	public static final BlockHeap TRASH_CAN = BlockHeap.register(TrashCanBlock::new, sColor -> sColor + "_trash_can", sColor -> BlockBehaviour.Properties.of().requiresCorrectToolForDrops().strength(2.5f, 3.0f).noOcclusion().sound(BlockSoundSets.LANTERN).mapColor(ExtravaganzaColor.fromString(sColor).getMapColor()), Extravaganza.namespace(), ExtravaganzaColor.STRINGS).registerBlockItems();
+	public static final BlockHeap FESTIVE_RUBBER_LADDER = BlockHeap.register(RubberLadderBlock::new, sColor -> sColor + "_festive_rubber_ladder", sColor -> BlockBehaviour.Properties.of().strength(1.5f, 3.0f).noOcclusion().sound(BlockSoundSets.PACKED_MUD).mapColor(ExtravaganzaColor.fromString(sColor).getMapColor()), Extravaganza.namespace(), ExtravaganzaColor.STRINGS).registerBlockItems();
 
-	public static final Supplier<BlockBehaviour.Properties> COLORFUL_SETTINGS = () -> BlockBehaviour.Properties.of().strength(1.5f, 3.0f).mapColor(MapColor.ICE).sound(SoundType.PACKED_MUD);
+	public static final Supplier<BlockBehaviour.Properties> COLORFUL_SETTINGS = () -> BlockBehaviour.Properties.of().strength(1.5f, 3.0f).mapColor(MapColor.ICE).sound(BlockSoundSets.PACKED_MUD);
 
 	public static final BlockRelatives COLORFUL_FESTIVE_RUBBER = ExtravaganzaBlocks.registerBlockSet("colorful_festive_rubber", COLORFUL_SETTINGS.get());
 	public static final BlockRelatives COLORFUL_FESTIVE_RUBBER_BRICKS = ExtravaganzaBlocks.registerBlockSet("colorful_festive_rubber_bricks", COLORFUL_SETTINGS.get());

@@ -1,5 +1,6 @@
 package com.mmodding.extravaganza;
 
+import com.mmodding.extravaganza.dispenser.HeliumBalloonDispenseBehavior;
 import com.mmodding.extravaganza.init.*;
 import com.mmodding.library.config.api.Config;
 import com.mmodding.library.config.api.content.ConfigSpec;
@@ -12,6 +13,8 @@ import net.fabricmc.fabric.api.loot.v3.LootTableEvents;
 import net.fabricmc.loader.api.FabricLoader;
 import net.minecraft.commands.Commands;
 import net.minecraft.core.Registry;
+import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.level.storage.loot.BuiltInLootTables;
@@ -71,6 +74,8 @@ public class Extravaganza implements ExtendedModInitializer {
 				}
 			}))
 		);
+
+		Registry.register(BuiltInRegistries.DISPENSE_BEHAVIOR_TYPE, Extravaganza.createId("helium_balloon"), HeliumBalloonDispenseBehavior.MAP_CODEC);
 
 		if (FabricLoader.getInstance().isModLoaded("ouch")) {
 			ExtravaganzaDamageTypes.ouch();

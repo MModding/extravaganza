@@ -4,7 +4,7 @@ import com.mmodding.extravaganza.Extravaganza;
 import com.mmodding.extravaganza.client.entity.state.MerryGoRoundRenderState;
 import com.mmodding.extravaganza.client.init.ExtravaganzaModelLayers;
 import com.mmodding.extravaganza.entity.MerryGoRoundEntity;
-import com.mmodding.library.resource.api.client.model.SimpleEntityModel;
+import com.mmodding.library.rendering.api.client.model.SimpleEntityModel;
 import com.mojang.blaze3d.vertex.PoseStack;
 import com.mojang.math.Axis;
 import net.minecraft.client.model.EntityModel;

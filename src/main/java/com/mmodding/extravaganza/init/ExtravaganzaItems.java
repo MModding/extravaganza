@@ -2,7 +2,6 @@ package com.mmodding.extravaganza.init;
 
 import com.mmodding.extravaganza.Extravaganza;
 import com.mmodding.extravaganza.ExtravaganzaColor;
-import com.mmodding.extravaganza.dispenser.HeliumBalloonDispenseBehavior;
 import com.mmodding.extravaganza.item.*;
 import com.mmodding.library.core.api.AdvancedContainer;
 import com.mmodding.library.item.api.wrapper.ItemHeap;
@@ -18,7 +17,6 @@ import net.minecraft.world.item.Item;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.item.component.Consumable;
 import net.minecraft.world.item.consume_effects.ApplyStatusEffectsConsumeEffect;
-import net.minecraft.world.level.block.DispenserBlock;
 
 import java.util.function.Function;
 
@@ -28,7 +26,7 @@ public class ExtravaganzaItems {
 
 	public static final Item RUBBER_EXTRACTOR = registerItem("rubber_extractor", RubberExtractorItem::new, new Item.Properties().stacksTo(1).durability(128));
 
-	public static final Item RUBBER_SCRAPER = registerItem("rubber_scraper", RubberScraperItem::new, new Item.Properties().durability(238).component(DataComponents.TOOL, RubberScraperItem.createToolComponent()));
+	public static final Item RUBBER_SCRAPER = registerItem("rubber_scraper", RubberScraperItem::new, new Item.Properties().durability(238).delayedComponent(DataComponents.TOOL, RubberScraperItem::createToolProperties));
 
 	public static final Item RUBBER = registerItem("rubber", new Item.Properties());
 
@@ -58,9 +56,9 @@ public class ExtravaganzaItems {
 	public static final Item EMPTY_POPCORN = registerItem("empty_popcorn", EmptyPopcornItem::new, new Item.Properties().stacksTo(16));
 	public static final Item POPCORN = registerItem("popcorn", new Item.Properties().food(new FoodProperties.Builder().nutrition(2).saturationModifier(0.5f).alwaysEdible().build()).usingConvertsTo(ExtravaganzaItems.EMPTY_POPCORN).stacksTo(1));
 
-	public static final Item CHERRY_BALLOON = registerItem("cherry_balloon", p -> new HeliumBalloonItem("cherry", p), new Item.Properties().stacksTo(16));
-	public static final Item CREEPER_BALLOON = registerItem("creeper_balloon", p -> new HeliumBalloonItem("creeper", p), new Item.Properties().stacksTo(16));
-	public static final Item ENDERMAN_BALLOON = registerItem("enderman_balloon", p -> new HeliumBalloonItem("enderman", p), new Item.Properties().stacksTo(16));
+	public static final Item CHERRY_BALLOON = registerItem("cherry_balloon", p -> new HeliumBalloonItem("cherry", p), new Item.Properties().stacksTo(16).dispensed(ExtravaganzaDispenseBehaviors.HELIUM_BALLOON));
+	public static final Item CREEPER_BALLOON = registerItem("creeper_balloon", p -> new HeliumBalloonItem("creeper", p), new Item.Properties().stacksTo(16).dispensed(ExtravaganzaDispenseBehaviors.HELIUM_BALLOON));
+	public static final Item ENDERMAN_BALLOON = registerItem("enderman_balloon", p -> new HeliumBalloonItem("enderman", p), new Item.Properties().stacksTo(16).dispensed(ExtravaganzaDispenseBehaviors.HELIUM_BALLOON));
 
 	public static final Item BAT = registerItem("bat", BatItem::new, new Item.Properties().stacksTo(1));
 
@@ -86,10 +84,5 @@ public class ExtravaganzaItems {
 				.displayItems((_, entries) -> mod.streamRegistryValues(BuiltInRegistries.ITEM).forEach(entries::accept))
 				.build()
 		);
-
-		ExtravaganzaItems.FESTIVE_BALLS.forEach(DispenserBlock::registerProjectileBehavior);
-		DispenserBlock.registerBehavior(ExtravaganzaItems.CHERRY_BALLOON, new HeliumBalloonDispenseBehavior());
-		DispenserBlock.registerBehavior(ExtravaganzaItems.CREEPER_BALLOON, new HeliumBalloonDispenseBehavior());
-		DispenserBlock.registerBehavior(ExtravaganzaItems.ENDERMAN_BALLOON, new HeliumBalloonDispenseBehavior());
 	}
 }

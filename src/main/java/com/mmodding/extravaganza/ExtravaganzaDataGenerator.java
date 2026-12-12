@@ -7,11 +7,11 @@ import com.mmodding.extravaganza.block.TrashCanBlock;
 import com.mmodding.extravaganza.data.ExtravaganzaBlockModelProcessors;
 import com.mmodding.extravaganza.init.*;
 import com.mmodding.extravaganza.item.RubberScraperItem;
-import com.mmodding.extravaganza.resource.ExtravaganzaDamageTypeResources;
-import com.mmodding.extravaganza.resource.ExtravaganzaFeatureResources;
-import com.mmodding.extravaganza.resource.ExtravaganzaPlacementResources;
+import com.mmodding.extravaganza.resource.*;
 import com.mmodding.library.block.api.wrapper.BlockRelatives;
 import com.mmodding.library.core.api.AdvancedContainer;
+import com.mmodding.library.core.api.MModdingLibrary;
+import com.mmodding.library.core.api.management.content.ResourceProvider;
 import com.mmodding.library.datagen.api.ExtendedDataGeneratorEntrypoint;
 import com.mmodding.library.datagen.api.lang.DefaultLangProcessors;
 import com.mmodding.library.datagen.api.management.DataManager;
@@ -24,6 +24,7 @@ import com.mmodding.library.datagen.api.provider.MModdingRecipeProvider;
 import com.mmodding.library.datagen.api.recipe.RecipeGenerator;
 import com.mmodding.library.datagen.api.tag.ValueTagAppender;
 import com.mmodding.library.datagen.api.tag.ValueTagProcessor;
+import com.mmodding.library.datagen.impl.management.RegistryDataManagerImpl;
 import com.mojang.math.Quadrant;
 import net.fabricmc.fabric.api.client.datagen.v1.provider.FabricModelProvider;
 import net.fabricmc.fabric.api.datagen.v1.FabricDataGenerator;
@@ -41,12 +42,15 @@ import net.minecraft.client.data.models.model.TextureSlot;
 import net.minecraft.client.renderer.block.dispatch.VariantMutator;
 import net.minecraft.core.Direction;
 import net.minecraft.core.HolderLookup;
+import net.minecraft.core.Registry;
+import net.minecraft.core.RegistrySetBuilder;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.data.BlockFamily;
 import net.minecraft.data.loot.BlockLootSubProvider;
 import net.minecraft.data.recipes.RecipeCategory;
 import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceKey;
 import net.minecraft.tags.BlockTags;
 import net.minecraft.tags.DamageTypeTags;
 import net.minecraft.tags.ItemTags;
@@ -70,9 +74,25 @@ public class ExtravaganzaDataGenerator implements ExtendedDataGeneratorEntrypoin
 		"glass", "garland", "pinata"
 	);
 
+	// war crimes you should not reproduce: likely temporary before this registry is fixed
+	@Override
+	public void buildReloadableRegistry(RegistrySetBuilder registryBuilder) {
+		RegistryDataManagerImpl manager = new RegistryDataManagerImpl() {
+			@Override
+			public <T> DataManager resource(ResourceKey<? extends Registry<T>> registry, ResourceProvider<T> provider) {
+				if (!registry.equals(Registries.DISPENSE_BEHAVIOR_TYPE)) { super.resource(registry, provider); }
+				return this;
+			}
+		};
+		this.setupManager(manager);
+		AdvancedContainer mod = AdvancedContainer.of(MModdingLibrary.getModContainer(this.getClass()));
+		manager.provideReloadableBootstraps(mod, registryBuilder);
+	}
+
 	@Override
 	public void setupManager(DataManager manager) {
 		// Resources
+		manager.resource(Registries.DISPENSE_BEHAVIOR, ExtravaganzaDispenseBehaviorResources::configure);
 		manager.resource(Registries.DAMAGE_TYPE, ExtravaganzaDamageTypeResources::configure);
 		manager.resource(Registries.FEATURE, ExtravaganzaFeatureResources::configure);
 		manager.resource(Registries.PLACED_FEATURE, ExtravaganzaPlacementResources::configure);

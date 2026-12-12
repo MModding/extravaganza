@@ -19,7 +19,6 @@ import net.minecraft.world.level.storage.ValueInput;
 import net.minecraft.world.level.storage.ValueOutput;
 import net.minecraft.world.phys.Vec3;
 import org.jspecify.annotations.NonNull;
-import org.jspecify.annotations.Nullable;
 
 public class MerryGoRoundEntity extends VehicleEntity {
 
@@ -120,7 +119,7 @@ public class MerryGoRoundEntity extends VehicleEntity {
 	public InteractionResult interact(Player player, InteractionHand hand, Vec3 location) {
 		if (player.getItemInHand(hand).is(ExtravaganzaItems.WRENCH_AGANZA)) {
 			if (this.entityData.get(MerryGoRoundEntity.POWER) < 10) {
-				this.entityData.set(MerryGoRoundEntity.POWER, (byte) Mth.clamp(this.entityData.get(MerryGoRoundEntity.POWER) + 1, 1, 10));
+				this.entityData.set(MerryGoRoundEntity.POWER, (byte) Math.clamp(this.entityData.get(MerryGoRoundEntity.POWER) + 1, 1, 10));
 			}
 			else {
 				this.entityData.set(MerryGoRoundEntity.POWER, (byte) 1);
@@ -151,7 +150,7 @@ public class MerryGoRoundEntity extends VehicleEntity {
 	protected void clampPassengerYaw(Entity passenger) {
 		passenger.setYBodyRot(this.getYRot());
 		float f = Mth.wrapDegrees(passenger.getYRot() - this.getYRot());
-		float g = Mth.clamp(f, -105.0f, 105.0f);
+		float g = Math.clamp(f, -105.0f, 105.0f);
 		passenger.setYRot(passenger.getYRot() + g - f);
 		passenger.setYHeadRot(passenger.getYRot());
 		if (passenger instanceof LivingEntity && this.getPassengers().size() == this.getMaxPassengers()) {
